@@ -1,0 +1,10 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Content Type Localization Migrator",
+  "Category": "Developer Tools",
+  "AlternateCategory": "Translations",
+  "AuthorDetails": { "Name": "Anju", "Url": "https://github.com/anju-sudo" },
+  "DocumentationUrl": "https://github.com/anju-sudo/ContentTypeLocalization-Migrator#readme",
+  "IssueTrackerUrl": "https://github.com/anju-sudo/ContentTypeLocalization-Migrator/issues",
+  "Tags": ["migration", "localization", "content types", "uSync"]
+}

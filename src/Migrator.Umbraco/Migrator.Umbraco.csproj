@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>Umbraco.ContentTypeLocalization.Migrator</PackageId>
+    <Version>0.1.0-preview.3</Version>
+    <Authors>Anju</Authors>
+    <Title>Content Type Localization Migrator</Title>
+    <Description>Migrate legacy Umbraco 13 dictionary-based content type labels to native Umbraco 17 localization using uSync exports.</Description>
+    <PackageProjectUrl>https://github.com/anju-sudo/ContentTypeLocalization-Migrator</PackageProjectUrl>
+    <RepositoryUrl>$(PackageProjectUrl)</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>umbraco-marketplace;umbraco;usync;localization;content-types;migration</PackageTags>
+    <StaticWebAssetBasePath>App_Plugins/ContentTypeLocalizationMigrator</StaticWebAssetBasePath>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="README.md" Pack="true" PackagePath="/" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Umbraco.Cms.Api.Management" Version="[17.9.0,18.0.0)" />
+    <ProjectReference Include="../Migrator.Core/Migrator.Core.csproj" />
+  </ItemGroup>
+</Project>

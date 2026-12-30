@@ -1,0 +1,17 @@
+{
+  "name": "Content Type Localization Migrator",
+  "version": "0.1.0-preview.3",
+  "extensions": [
+    {
+      "type": "dashboard",
+      "alias": "ContentTypeLocalizationMigrator.Dashboard",
+      "name": "Content Type Localization Migrator",
+      "element": "/App_Plugins/ContentTypeLocalizationMigrator/dashboard.js",
+      "meta": { "label": "Localization Migrator", "pathname": "localization-migrator" },
+      "conditions": [
+        { "alias": "Umb.Condition.SectionAlias", "match": "Umb.Section.Settings" },
+        { "alias": "Umb.Condition.CurrentUser.IsAdmin" }
+      ]
+    }
+  ]
+}
